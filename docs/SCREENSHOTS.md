@@ -1,13 +1,13 @@
 # Capturas
 
 Capturas reales de **Estela 1.0.2-fix (versionCode 6)** en MEmu Player,
-Android 9, pantalla vertical de 1080 × 1920.
+Android 9, pantalla vertical de 1080 px de ancho.
 
 - Solo aparecen las **10 canciones CC0** de la demo. No hay música de otros
   artistas ni archivos con copyright.
-- Se quitaron las notificaciones de otras apps. En algunas capturas también se
-  ocultó la barra de estado para que la imagen quedara limpia; la notificación
-  propia de Estela **no** se desactivó.
+- Se quitaron las notificaciones de otras apps. En las capturas que tenían
+  barra de estado se recortó la barra para que no se viera ningún icono; la
+  notificación propia de Estela **no** se desactivó.
 - Las portadas son las generadas por la app para los archivos de demostración.
   Estela lee carátulas reales desde la metadata; ver
   [`CARATULAS.md`](CARATULAS.md).

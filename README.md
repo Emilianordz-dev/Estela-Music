@@ -51,9 +51,10 @@ instalar el APK que quieras sin buscar entre carpetas mezcladas.
 
 ## Capturas
 
-Las capturas están hechas en MEmu Player (Android 9, vertical 1080 × 1920) con
-la 1.0.2-fix y solo las 10 canciones CC0 de la demo. No se ven canciones de
-otros artistas ni notificaciones de otras apps.
+Las capturas están hechas en MEmu Player (Android 9, vertical, 1080 px de
+ancho) con la 1.0.2-fix y solo las 10 canciones CC0 de la demo. No se ven
+canciones de otros artistas ni notificaciones de otras apps. En las que tenían
+barra de estado se recortó la barra para eliminar cualquier icono.
 
 | Inicio | Reproductor | Biblioteca |
 |:---:|:---:|:---:|
