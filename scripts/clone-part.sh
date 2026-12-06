@@ -26,4 +26,4 @@ git checkout "$BRANCH"
 echo
 echo "Listo: $DEST"
 echo "Contenido descargado:"
-git ls-files
+find . -path './.git' -prune -o -type f -print | sed 's#^\./##' | sort
