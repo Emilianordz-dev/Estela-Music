@@ -11,13 +11,15 @@
 
 ## Releases sugeridas
 
+La release principal recomendada es **`v1.0.2-fix`**, superior a `v1.0.3`.
+
 | Tag | Título | APK principal |
 |---|---|---|
+| **`v1.0.2-fix`** | **Estela 1.0.2 FIX (recomendada, superior a 1.0.3)** | `releases/1.0.2-fix/apk/estela-1.0.2-fix-v6-final.apk` |
 | `v1.0.0` | Estela 1.0.0 | `releases/1.0.0/apk/estela-1.0.0-release-signed-debug-key.apk` |
 | `v1.0.1` | Estela 1.0.1 | `releases/1.0.1/apk/estela-1.0.1-release-signed-debug-key.apk` |
 | `v1.0.2` | Estela 1.0.2 | `releases/1.0.2/apk/estela-1.0.2-release-signed-debug-key.apk` |
 | `v1.0.3` | Estela 1.0.3 | `releases/1.0.3/apk/estela-1.0.3-release-signed-debug-key.apk` |
-| `v1.0.2-fix` | Estela 1.0.2 FIX | `releases/1.0.2-fix/apk/estela-1.0.2-fix-v6-final.apk` |
 
 Los APK `unsigned` pueden adjuntarse como assets separados. Los intermedios de
 1.0.2-fix no se recomiendan como release.

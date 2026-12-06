@@ -4,13 +4,15 @@ Repositorio: `https://github.com/Emilianordz-dev/Estela-Music`
 
 ## APK recomendados
 
-| Versión | Descarga |
-|---|---|
-| 1.0.0 | [estela-1.0.0-release-signed-debug-key.apk](https://github.com/Emilianordz-dev/Estela-Music/raw/main/releases/1.0.0/apk/estela-1.0.0-release-signed-debug-key.apk) |
-| 1.0.1 | [estela-1.0.1-release-signed-debug-key.apk](https://github.com/Emilianordz-dev/Estela-Music/raw/main/releases/1.0.1/apk/estela-1.0.1-release-signed-debug-key.apk) |
-| 1.0.2 | [estela-1.0.2-release-signed-debug-key.apk](https://github.com/Emilianordz-dev/Estela-Music/raw/main/releases/1.0.2/apk/estela-1.0.2-release-signed-debug-key.apk) |
-| 1.0.3 | [estela-1.0.3-release-signed-debug-key.apk](https://github.com/Emilianordz-dev/Estela-Music/raw/main/releases/1.0.3/apk/estela-1.0.3-release-signed-debug-key.apk) |
-| 1.0.2-fix | [estela-1.0.2-fix-v6-final.apk](https://github.com/Emilianordz-dev/Estela-Music/raw/main/releases/1.0.2-fix/apk/estela-1.0.2-fix-v6-final.apk) |
+**Descarga `1.0.2-fix`: es la recomendada y superior a 1.0.3.**
+
+| Versión | Descarga | Nota |
+|---|---|---|
+| **1.0.2-fix** | [estela-1.0.2-fix-v6-final.apk](https://github.com/Emilianordz-dev/Estela-Music/raw/main/releases/1.0.2-fix/apk/estela-1.0.2-fix-v6-final.apk) | **Recomendada; superior a 1.0.3** |
+| 1.0.0 | [estela-1.0.0-release-signed-debug-key.apk](https://github.com/Emilianordz-dev/Estela-Music/raw/main/releases/1.0.0/apk/estela-1.0.0-release-signed-debug-key.apk) | Histórica |
+| 1.0.1 | [estela-1.0.1-release-signed-debug-key.apk](https://github.com/Emilianordz-dev/Estela-Music/raw/main/releases/1.0.1/apk/estela-1.0.1-release-signed-debug-key.apk) | Histórica |
+| 1.0.2 | [estela-1.0.2-release-signed-debug-key.apk](https://github.com/Emilianordz-dev/Estela-Music/raw/main/releases/1.0.2/apk/estela-1.0.2-release-signed-debug-key.apk) | Base del fix |
+| 1.0.3 | [estela-1.0.3-release-signed-debug-key.apk](https://github.com/Emilianordz-dev/Estela-Music/raw/main/releases/1.0.3/apk/estela-1.0.3-release-signed-debug-key.apk) | Solo cambios menores |
 
 ## APK sin firmar
 

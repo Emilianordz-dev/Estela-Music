@@ -1,4 +1,9 @@
-# Port de escritorio
+# Port de escritorio — ENTERAMENTE EXPERIMENTAL
+
+> **Aviso:** este port para PC es **enteramente experimental**. No es el
+> producto principal, no está probado a fondo, puede fallar o estar incompleto
+> y no tiene soporte. Para usar Estela, instala el APK de Android de la versión
+> recomendada (`1.0.2-fix`).
 
 Dos variantes del port nativo en Rust de Estela (`estela-desktop`), versión
 1.1.0. No son APK.

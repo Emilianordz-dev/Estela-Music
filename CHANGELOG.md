@@ -1,5 +1,9 @@
 # Changelog
 
+> **1.0.2-fix es la versión recomendada y es superior a 1.0.3.** Incluye las
+> correcciones de reproducción, cola, tema, borrado, notificaciones, fundido,
+> ReplayGain, salida de audio, metadatos y ajustes que 1.0.3 no tiene.
+
 ## 1.0.2-fix (versionCode 6)
 
 Copia corregida local de 1.0.2, no una release oficial.

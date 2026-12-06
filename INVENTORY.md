@@ -32,13 +32,15 @@ Git.
 
 ## APK finales recomendados
 
+**`1.0.2-fix` es la versión recomendada y es superior a 1.0.3.**
+
 | Versión | APK |
 |---|---|
+| **1.0.2-fix** | `releases/1.0.2-fix/apk/estela-1.0.2-fix-v6-final.apk` |
 | 1.0.0 | `releases/1.0.0/apk/estela-1.0.0-release-signed-debug-key.apk` |
 | 1.0.1 | `releases/1.0.1/apk/estela-1.0.1-release-signed-debug-key.apk` |
 | 1.0.2 | `releases/1.0.2/apk/estela-1.0.2-release-signed-debug-key.apk` |
 | 1.0.3 | `releases/1.0.3/apk/estela-1.0.3-release-signed-debug-key.apk` |
-| 1.0.2-fix | `releases/1.0.2-fix/apk/estela-1.0.2-fix-v6-final.apk` |
 
 ## Todos los APK copiados
 
