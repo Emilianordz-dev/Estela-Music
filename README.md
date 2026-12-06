@@ -13,6 +13,15 @@ instalar el APK que quieras sin buscar entre carpetas mezcladas.
   <img src="docs/screenshots/02-biblioteca.png" width="240" alt="Biblioteca de Estela">
 </p>
 
+## Estado rápido
+
+| | |
+|---|---|
+| **Android recomendado** | **`1.0.2-fix` (versionCode 6)**, superior a 1.0.3 |
+| **Port de escritorio** | **Experimental**, no recomendado para uso diario |
+| **Carátulas** | Se leen de la **metadata** del archivo; incrusta la carátula en tus canciones |
+| **Música de las capturas** | 10 pistas **CC0**, sin copyright |
+
 ## Elegir una versión
 
 > **Recomendada: `1.0.2-fix` (versionCode 6).** Es **superior a 1.0.3**:
