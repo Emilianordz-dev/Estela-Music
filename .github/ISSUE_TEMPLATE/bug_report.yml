@@ -1,0 +1,57 @@
+name: Bug report
+description: Reportar un error de Estela
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por reportar. Indica la versión y el APK exacto que usaste.
+  - type: dropdown
+    id: version
+    attributes:
+      label: Versión de Estela
+      options:
+        - 1.0.0
+        - 1.0.1
+        - 1.0.2
+        - 1.0.3
+        - 1.0.2-fix
+        - Otra / no lo sé
+    validations:
+      required: true
+  - type: input
+    id: apk
+    attributes:
+      label: APK usado
+      description: Nombre del archivo dentro de la carpeta apk de la versión.
+      placeholder: estela-1.0.2-fix-v6-final.apk
+  - type: input
+    id: device
+    attributes:
+      label: Teléfono y Android
+      placeholder: Samsung SM-A528B, Android 14
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducir
+      placeholder: |
+        1. Abrir...
+        2. Tocar...
+        3. Ocurre...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Resultado esperado
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs o capturas
+      description: Pega logcat o adjunta capturas si es posible.
+      render: shell

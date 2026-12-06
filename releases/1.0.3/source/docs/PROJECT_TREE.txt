@@ -1,0 +1,150 @@
+EstelaRelease1.0.3
+|
+|-- app/
+|   |-- src/main/java/com/estela/music/
+|   |   |-- MainActivity.kt                       <- entrada: permisos, scan, setContent
+|   |   |-- data/
+|   |   |   |-- CoverStore.kt                     <- portadas (MediaMetadataRetriever + cache)
+|   |   |   |-- EstelaData.kt                     <- estado global: pistas, albumes, artistas, listas, letras
+|   |   |   |-- EstelaPrefs.kt                    <- SharedPreferences: tema, ajustes, favoritos, letras, carpetas
+|   |   |   |-- Letra.kt                          <- data class Letra (lineas + tiempos)
+|   |   |   |-- LyricsMatcher.kt                  <- asigna letras a pistas
+|   |   |   |-- LyricsParser.kt                   <- parsea .lrc y .str a objetos Letra
+|   |   |   |-- LyricsScanner.kt                  <- busca .lrc/.str junto a las canciones
+|   |   |   |-- MediaScanner.kt                   <- escaneo MediaStore -> List<Track>, mojibake, relative_path Q+
+|   |   |   |-- SystemState.kt                    <- estado del sistema (volumen, etc.)
+|   |   |   \-- Track.kt                          <- data class Track
+|   |   |-- model/
+|   |   |   |-- Album.java                        <- album (id, titulo, artista, anio, tinte)
+|   |   |   |-- Artista.java                      <- artista (id, nombre, pal)
+|   |   |   |-- Lista.java                        <- lista de reproduccion (id, titulo, desc, tinte, pistas)
+|   |   |   \-- Pista.java                        <- cancion (id, titulo, dur, album, artista, carpeta, uri, ruta)
+|   |   |-- playback/
+|   |   |   |-- MusicService.kt                   <- MediaSessionService (notificacion, Android Auto, bluetooth)
+|   |   |   |-- PlaybackFx.kt                     <- efectos de audio (ecualizador)
+|   |   |   \-- PlayerHolder.kt                   <- ExoPlayer singleton (play/pause/seek/skip/speed/gapless/normalize)
+|   |   \-- ui/
+|   |       |-- EstelaApp.kt                      <- composable raiz: estado, Scaffold, tabs, sheets, dialogos (~1900 lineas)
+|   |       |-- components/
+|   |       |   |-- Equalizer.kt                  <- componente visual del ecualizador
+|   |       |   |-- GenerativeArt.kt              <- arte generativo de fondo
+|   |       |   |-- LightOrbit.kt                 <- OrbitBorder (borde luminoso), lee prefs marco/botones/brillo/rapidez
+|   |       |   |-- MiniPlayer.kt                 <- mini reproductor (sin OrbitBorder, barra pegada al borde)
+|   |       |   |-- Motion.kt                     <- AnimatedSwitch accesible, Halo, animaciones
+|   |       |   |-- Plural.kt                     <- helpers de pluralizacion (nCanciones, nAlbumes, ...)
+|   |       |   |-- Sheet.kt                      <- SheetFrame, SheetOption (base de hojas modales)
+|   |       |   \-- TrackRow.kt                   <- fila de cancion (seleccionable, swipe-to-queue)
+|   |       |-- screens/
+|   |       |   |-- collection/
+|   |       |   |   \-- CollectionScreen.kt       <- detalle de album, artista, lista o carpeta
+|   |       |   |-- folders/
+|   |       |   |   \-- FoldersScreen.kt          <- carpetas del telefono + FolderSheet composable
+|   |       |   |-- home/
+|   |       |   |   \-- HomeScreen.kt             <- inicio: recientes, top, artistas, acceso rapido
+|   |       |   |-- library/
+|   |       |   |   \-- LibraryScreen.kt          <- biblioteca: canciones, albumes, artistas, listas
+|   |       |   |-- player/
+|   |       |   |   |-- PlayerPanels.kt           <- LyricsPanel (letra) + QueuePanel (cola)
+|   |       |   |   \-- PlayerScreen.kt           <- reproductor completo: arte, controles, paneles
+|   |       |   |-- search/
+|   |       |   |   \-- SearchScreen.kt           <- buscar: recientes, explorar, resultados por categoria
+|   |       |   |-- settings/
+|   |       |   |   |-- SettingsScreen.kt         <- ajustes: tema, luz, reproduccion, archivos, general
+|   |       |   |   \-- StatsScreen.kt            <- estadisticas de escucha
+|   |       |   \-- welcome/
+|   |       |       |-- NotificationShade.kt      <- vista previa del shade de notificaciones
+|   |       |       \-- WelcomeScreen.kt          <- pantalla de bienvenida
+|   |       |-- sheets/
+|   |       |   \-- Sheets.kt                     <- todas las hojas: EQ, volumen, timer, speed, carpetas, about + EQ_PRESETS
+|   |       \-- theme/
+|   |           |-- Color.kt                      <- paleta oscura+clara con getters dinamicos via ThemeState
+|   |           |-- Theme.kt                      <- EstelaTheme (MaterialTheme DarkColors/LightColors)
+|   |           \-- Type.kt                       <- EstelaTypography
+|   |-- src/main/res/
+|   |   |-- drawable/
+|   |   |   |-- ic_app_logo.xml                   <- logo de la app
+|   |   |   \-- ic_launcher_foreground.xml         <- foreground del icono adaptive
+|   |   |-- mipmap-anydpi-v26/
+|   |   |   |-- ic_launcher.xml                   <- icono adaptive
+|   |   |   \-- ic_launcher_round.xml             <- icono adaptive redondo
+|   |   |-- mipmap-hdpi/
+|   |   |   |-- ic_launcher.png                   <- icono 2.0x
+|   |   |   \-- ic_launcher_round.png             <- icono redondo 2.0x
+|   |   |-- mipmap-mdpi/
+|   |   |   |-- ic_launcher.png                   <- icono 1.0x
+|   |   |   \-- ic_launcher_round.png             <- icono redondo 1.0x
+|   |   |-- mipmap-xhdpi/
+|   |   |   |-- ic_launcher.png                   <- icono 3.0x
+|   |   |   \-- ic_launcher_round.png             <- icono redondo 3.0x
+|   |   |-- mipmap-xxhdpi/
+|   |   |   |-- ic_launcher.png                   <- icono 4.0x
+|   |   |   \-- ic_launcher_round.png             <- icono redondo 4.0x
+|   |   |-- mipmap-xxxhdpi/
+|   |   |   |-- ic_launcher.png                   <- icono 5.0x
+|   |   |   \-- ic_launcher_round.png             <- icono redondo 5.0x
+|   |   \-- values/
+|   |       |-- colors.xml                        <- colores de recursos
+|   |       |-- ic_launcher_colors.xml            <- colores del icono
+|   |       |-- strings.xml                       <- strings de la app
+|   |       \-- themes.xml                        <- temas XML
+|   |-- src/main/AndroidManifest.xml              <- permisos, MainActivity, MusicService
+|   |-- build.gradle.kts                          <- dependencias, buildTypes, versionCode=4 (1.0.3)
+|   \-- proguard-rules.pro                        <- reglas ProGuard (minify desactivado)
+|
+|-- docs/                                         <- documentacion de mantenimiento
+|   |-- ARCHITECTURE.md                           <- estructura, paquetes, responsabilidades, flujos
+|   |-- DEPENDENCIES.md                           <- todas las dependencias con versiones
+|   |-- FILEMAP.md                                <- cada archivo .kt con descripcion de una linea
+|   \-- PROJECT_TREE.txt                          <- este arbol
+|
+|-- icon-work/                                    <- trabajo de diseno del icono
+|   |-- android/
+|   |   |-- drawable/
+|   |   |   \-- ic_launcher_foreground.xml        <- foreground del icono para copiar
+|   |   |-- mipmap-anydpi-v26/
+|   |   |   |-- ic_launcher.xml                   <- icono adaptive
+|   |   |   \-- ic_launcher_round.xml             <- icono adaptive redondo
+|   |   |-- mipmap-hdpi/
+|   |   |   |-- ic_launcher.png                   <- icono 2.0x
+|   |   |   \-- ic_launcher_round.png             <- icono redondo 2.0x
+|   |   |-- mipmap-mdpi/
+|   |   |   |-- ic_launcher.png                   <- icono 1.0x
+|   |   |   \-- ic_launcher_round.png             <- icono redondo 1.0x
+|   |   |-- mipmap-xhdpi/
+|   |   |   |-- ic_launcher.png                   <- icono 3.0x
+|   |   |   \-- ic_launcher_round.png             <- icono redondo 3.0x
+|   |   |-- mipmap-xxhdpi/
+|   |   |   |-- ic_launcher.png                   <- icono 4.0x
+|   |   |   \-- ic_launcher_round.png             <- icono redondo 4.0x
+|   |   |-- mipmap-xxxhdpi/
+|   |   |   |-- ic_launcher.png                   <- icono 5.0x
+|   |   |   \-- ic_launcher_round.png             <- icono redondo 5.0x
+|   |   \-- values/
+|   |       \-- ic_launcher_colors.xml            <- colores del icono
+|   |-- master/
+|   |   \-- estela-icon.svg                       <- SVG fuente del icono
+|   |-- previews/
+|   |   |-- estela-192.png                        <- preview 192px
+|   |   |-- estela-48.png                         <- preview 48px
+|   |   |-- estela-512.png                        <- preview 512px
+|   |   \-- preview-sheet.png                     <- hoja de vistas previas
+|   \-- README.md                                 <- notas del proceso de diseno
+|
+|-- release/                                      <- entrega final
+|   |-- estela-1.0.3-signed.apk                   <- APK firmado con debug keystore (para pruebas)
+|   |-- estela-1.0.3-unsigned.apk                 <- APK sin firmar (firmar con keystore de release)
+|   |-- README.md                                 <- instrucciones de instalacion y requisitos
+|   \-- CHANGELOG.md                              <- historial 1.0.0 -> 1.0.3
+|
+|-- gradle/
+|   \-- wrapper/
+|       |-- gradle-wrapper.jar                <- wrapper de Gradle
+|       \-- gradle-wrapper.properties         <- version del wrapper
+|-- gradlew                                   <- script de Gradle (Linux/Mac)
+|-- gradlew.bat                               <- script de Gradle (Windows)
+|-- build.gradle.kts                          <- plugins AGP 8.7.3 / Kotlin 2.0.21
+|-- settings.gradle.kts                       <- nombre del proyecto "Estela"
+|-- gradle.properties                         <- config de Gradle
+|-- local.properties                          <- ruta del SDK (generado, no commitear)
+\-- app/build/                                <- artefactos de compilacion (generado, no commitear)
+

@@ -1,0 +1,8 @@
+[package]
+name = "estela-setup"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "estela-setup"
+path = "src/main.rs"

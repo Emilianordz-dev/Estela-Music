@@ -1,0 +1,11 @@
+# Build configuration for the Windows GNU target.
+#
+# The GNU toolchain needs `dlltool.exe` for `raw-dylib` imports (windows-sys and
+# friends). rustup ships it inside the toolchain's `self-contained` folder but
+# does not add that folder to PATH, and Cargo's `[env]` cannot override PATH for
+# the rustc process. `tools/rustc-launcher.exe` is a tiny wrapper that prepends
+# the folder and then runs the real rustc with the original arguments, so a
+# clean `cargo build` works from any shell with no extra setup.
+[build]
+rustc-wrapper = "tools/rustc-launcher.exe"
+jobs = 4

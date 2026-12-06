@@ -1,0 +1,36 @@
+# Android / Gradle
+.gradle/
+**/.gradle/
+build/
+**/build/
+.kotlin/
+**/.kotlin/
+local.properties
+**/local.properties
+*.iml
+.idea/
+.vscode/
+captures/
+.cxx/
+.externalNativeBuild/
+*.hprof
+hs_err_pid*
+*.log
+
+# Firmas y metadatos de firma
+*.jks
+*.keystore
+*.idsig
+
+# Rust
+target/
+**/target/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ZIP original de 95 MB con caches de Gradle.
+# Se conserva en local, pero no se sube por defecto.
+archive/original/

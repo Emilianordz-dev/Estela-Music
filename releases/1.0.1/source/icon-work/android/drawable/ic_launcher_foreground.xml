@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Estela: UN solo trazo con degradado de opacidad -->
+    <path
+        android:pathData="M 22,54 Q 25,30 28,30 Q 31,30 34,54 Q 37,78 40,78 Q 43,78 46,54 Q 49,30 52,30 Q 55,30 58,54 Q 61,78 64,78 Q 67,78 70,54"
+        android:fillColor="#00000000"
+        android:strokeColor="#CDB2FF"
+        android:strokeWidth="11"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeAlpha="1">
+        <gradient
+            android:type="linear"
+            android:startX="22"
+            android:startY="54"
+            android:endX="70"
+            android:endY="54"
+            android:startColor="#26CDB2FF"
+            android:endColor="#FFCDB2FF" />
+    </path>
+
+    <!-- Halo de la cabeza luminosa -->
+    <path
+        android:pathData="M 61,54 a 13,13 0 1,0 26,0 a 13,13 0 1,0 -26,0"
+        android:fillColor="#CDB2FF"
+        android:fillAlpha="0.5"
+        android:strokeColor="#00000000" />
+
+    <!-- Cabeza de la estela -->
+    <path
+        android:pathData="M 65,54 a 9,9 0 1,0 18,0 a 9,9 0 1,0 -18,0"
+        android:fillColor="#EFE5FF"
+        android:strokeColor="#00000000" />
+</vector>

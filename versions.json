@@ -1,0 +1,154 @@
+﻿{
+  "project": "Estela",
+  "package": "com.estela.music",
+  "organized_at": "2026-12-05",
+  "signatures": {
+    "android_debug_main": "725b045e2d644caf76db2eb70bfc71557c4754ef2b499c227dd1e3120cda6a31",
+    "android_debug_alternate": "de5b5dd24bd5b89c9249c8f36bec895a92c2d895f1926d49ca2b69adc444250f"
+  },
+  "versions": [
+    {
+      "id": "1.0-initial",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "source": "history/1.0-initial/source",
+      "type": "initial",
+      "apks": ["history/1.0-initial/apk/estela-1.0.0-initial-debug.apk"]
+    },
+    {
+      "id": "1.0.0",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "source": "releases/1.0.0/source",
+      "type": "release",
+      "apks": [
+        "releases/1.0.0/apk/estela-1.0.0-release-signed-debug-key.apk",
+        "releases/1.0.0/apk/estela-1.0.0-release-unsigned.apk"
+      ]
+    },
+    {
+      "id": "1.0.1",
+      "versionName": "1.0.1",
+      "versionCode": 2,
+      "source": "releases/1.0.1/source",
+      "type": "release",
+      "apks": [
+        "releases/1.0.1/apk/estela-1.0.1-release-signed-debug-key.apk",
+        "releases/1.0.1/apk/estela-1.0.1-release-unsigned.apk"
+      ]
+    },
+    {
+      "id": "1.0.2",
+      "versionName": "1.0.2",
+      "versionCode": 3,
+      "source": "releases/1.0.2/source",
+      "type": "release",
+      "apks": [
+        "releases/1.0.2/apk/estela-1.0.2-release-signed-debug-key.apk",
+        "releases/1.0.2/apk/estela-1.0.2-release-unsigned.apk"
+      ]
+    },
+    {
+      "id": "1.0.3",
+      "versionName": "1.0.3",
+      "versionCode": 4,
+      "source": "releases/1.0.3/source",
+      "type": "release",
+      "apks": [
+        "releases/1.0.3/apk/estela-1.0.3-release-signed-debug-key.apk",
+        "releases/1.0.3/apk/estela-1.0.3-release-unsigned.apk",
+        "releases/1.0.3/apk/build/estela-1.0.3-build-signed-debug-key.apk",
+        "releases/1.0.3/apk/build/estela-1.0.3-build-unsigned.apk"
+      ]
+    },
+    {
+      "id": "1.0.2-fix",
+      "versionName": "1.0.2",
+      "versionCode": 6,
+      "source": "releases/1.0.2-fix/source",
+      "type": "local-fix",
+      "notes": "Copia corregida local; no es una release original.",
+      "apks": [
+        "releases/1.0.2-fix/apk/estela-1.0.2-fix-v6-final.apk",
+        "releases/1.0.2-fix/apk/estela-1.0.2-fix-v6-unsigned.apk"
+      ]
+    },
+    {
+      "id": "1.0-anim-1",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "source": "experiments/1.0-anim-1/source",
+      "type": "experiment",
+      "apks": ["experiments/1.0-anim-1/apk/estela-1.0-anim-1-debug.apk"]
+    },
+    {
+      "id": "1.0-anim-2",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "source": "experiments/1.0-anim-2/source",
+      "type": "experiment",
+      "apks": ["experiments/1.0-anim-2/apk/estela-1.0-anim-2-debug.apk"]
+    },
+    {
+      "id": "1.0-anim-3",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "source": "experiments/1.0-anim-3/source",
+      "type": "experiment",
+      "apks": ["experiments/1.0-anim-3/apk/estela-1.0-anim-3-debug.apk"]
+    },
+    {
+      "id": "1.0-anim-4",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "source": "experiments/1.0-anim-4/source",
+      "type": "experiment",
+      "apks": ["experiments/1.0-anim-4/apk/estela-1.0-anim-4-debug.apk"]
+    },
+    {
+      "id": "1.0-anim-5",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "source": "experiments/1.0-anim-5/source",
+      "type": "experiment",
+      "apks": ["experiments/1.0-anim-5/apk/estela-1.0-anim-5-debug.apk"]
+    },
+    {
+      "id": "1.0-anim-6",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "source": "experiments/1.0-anim-6/source",
+      "type": "experiment",
+      "apks": ["experiments/1.0-anim-6/apk/estela-1.0-anim-6-debug.apk"]
+    },
+    {
+      "id": "1.0-anim-7",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "source": "experiments/1.0-anim-7/source",
+      "type": "experiment",
+      "apks": [
+        "experiments/1.0-anim-7/apk/estela-1.0-anim-7-debug.apk",
+        "experiments/1.0-anim-7/apk/estela-1.0-anim-7-debug-legacy.apk"
+      ]
+    },
+    {
+      "id": "1.0-anim-debug",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "source": "experiments/1.0-anim-debug/source",
+      "type": "experiment",
+      "apks": ["experiments/1.0-anim-debug/apk/estela-1.0-anim-debug-build.apk"]
+    },
+    {
+      "id": "1.0-real",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "source": "experiments/1.0-real/source",
+      "type": "experiment",
+      "apks": ["experiments/1.0-real/apk/estela-1.0-real-debug.apk"]
+    }
+  ]
+}
+
+

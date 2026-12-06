@@ -1,0 +1,30 @@
+[package]
+name = "estela"
+version = "1.1.0"
+edition = "2021"
+description = "Estela - native desktop music player (port of com.estela.music)"
+license = "MIT"
+
+[[bin]]
+name = "estela"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.29", default-features = false, features = ["default_fonts", "glow"] }
+egui = "0.29"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "bmp"] }
+rodio = { version = "0.19", optional = true, default-features = false, features = ["symphonia-all"] }
+symphonia = { version = "0.5", optional = true, default-features = false, features = ["aac", "isomp4"] }
+cpal = { version = "0.15", optional = true }
+
+[features]
+default = ["audio"]
+audio = ["rodio", "symphonia", "cpal"]
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108">
+  <defs>
+    <linearGradient id="tailGrad" x1="22" y1="0" x2="70" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#CDB2FF" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#CDB2FF" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="74" cy="54" r="13" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#CDB2FF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#CDB2FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Fondo nocturno violeta -->
+  <rect width="108" height="108" fill="#1D1228"/>
+
+  <!-- Estela: UN solo trazo, degradado de opacidad (sin costuras) -->
+  <path d="M 22 54 Q 25 30 28 30 Q 31 30 34 54 Q 37 78 40 78 Q 43 78 46 54 Q 49 30 52 30 Q 55 30 58 54 Q 61 78 64 78 Q 67 78 70 54"
+        fill="none"
+        stroke="url(#tailGrad)"
+        stroke-width="11"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Halo de la cabeza luminosa -->
+  <circle cx="74" cy="54" r="13" fill="url(#glowGrad)"/>
+
+  <!-- Cabeza de la estela -->
+  <circle cx="74" cy="54" r="9" fill="#EFE5FF"/>
+</svg>
